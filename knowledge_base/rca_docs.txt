@@ -1,0 +1,15 @@
+Root Cause Analysis (RCA) Documentation
+
+1. Root Cause Analysis identifies the underlying cause of a problem.
+2. RCA is required for major production incidents and recurring failures.
+3. The first step is to identify and clearly define the problem.
+4. Collect logs, error reports, monitoring data, and user feedback.
+5. Analyze the timeline of events leading to the incident.
+6. Use the Five Whys technique to identify the root cause.
+7. Fishbone diagrams can help categorize possible causes.
+8. Identify whether the issue originated from code, infrastructure, or configuration.
+9. Document the root cause and its impact on business operations.
+10. Define corrective actions to resolve the existing issue.
+11. Define preventive actions to avoid similar incidents.
+12. Assign responsibilities and deadlines for each action item.
+13. Review the effectiveness of implemented solutions.

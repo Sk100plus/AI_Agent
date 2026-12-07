@@ -1,0 +1,16 @@
+Technical Documentation
+
+1. The company uses React.js for frontend application development.
+2. Node.js and Express.js are used for backend development.
+3. MongoDB is the primary NoSQL database.
+4. REST APIs enable communication between frontend and backend services.
+5. JWT is used for user authentication and authorization.
+6. Passwords must be securely hashed before database storage.
+7. Git and GitHub are used for version control.
+8. Developers must create feature branches for new functionality.
+9. Pull requests require code review before merging.
+10. APIs should return appropriate HTTP status codes.
+11. Environment variables must be stored in a separate .env file.
+12. Production applications must include proper error handling.
+13. Developers should write unit tests for critical functionality.
+14. Technical issues must be documented in the project knowledge base.

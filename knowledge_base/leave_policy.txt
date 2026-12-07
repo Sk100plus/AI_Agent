@@ -1,0 +1,14 @@
+Employee Leave Policy
+
+1. Every full-time employee receives 18 paid leaves annually.
+2. Employees receive 12 casual and 6 sick leaves per year.
+3. Leave requests must be submitted through the HR portal.
+4. Planned leaves should be requested at least three days in advance.
+5. Emergency leave must be communicated to the reporting manager.
+6. Sick leave exceeding two consecutive days may require a medical certificate.
+7. Unused casual leaves cannot be carried forward.
+8. Unused sick leaves follow the company's carry-forward policy.
+9. Employees must obtain manager approval before taking planned leave.
+10. Public holidays are separate from paid leave balances.
+11. Unapproved absences may result in salary deductions.
+12. Leave balances can be checked through the employee dashboard.

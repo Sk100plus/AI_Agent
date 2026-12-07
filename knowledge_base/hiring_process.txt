@@ -1,0 +1,14 @@
+Company Hiring Process
+
+1. The hiring process consists of five major stages.
+2. Candidates must submit their resumes through the career portal.
+3. The HR team reviews applications based on eligibility and skills.
+4. Shortlisted candidates are invited for an online assessment.
+5. The technical assessment evaluates programming and problem-solving skills.
+6. Candidates who qualify attend one or two technical interviews.
+7. Technical interviews cover DSA, OOP, DBMS, OS, and project experience.
+8. Selected candidates proceed to the HR interview.
+9. HR interviews evaluate communication, teamwork, and cultural fit.
+10. Final selected candidates receive an offer letter through email.
+11. Candidates must submit educational and identity documents.
+12. The onboarding team shares joining instructions before the joining date.
